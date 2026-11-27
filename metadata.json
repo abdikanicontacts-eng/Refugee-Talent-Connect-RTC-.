@@ -1,0 +1,6 @@
+{
+  "name": "Refugee Talent Connect",
+  "description": "Your Skills. Your Future. Your Opportunity. AI-powered platform connecting displaced talent with verified employment, credential recognition, mentorship, and learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

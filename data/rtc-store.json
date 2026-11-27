@@ -1,0 +1,618 @@
+{
+  "users": [
+    {
+      "id": "usr-refugee-1",
+      "email": "amina.hassan@rtc-demo.org",
+      "fullName": "Amina Hassan",
+      "role": "refugee",
+      "status": "active",
+      "emailVerified": true,
+      "consentGiven": true,
+      "privacySettings": {
+        "shareProfileWithEmployers": true,
+        "shareContactWithMentors": true,
+        "hideSensitiveDisplacementInfo": true
+      },
+      "blockedUserIds": [],
+      "createdAt": "2026-11-27T12:39:33.703Z",
+      "passwordHash": "7cfb9b66227675afa4c99a04241a7a8e896e78d3f1ebf8f256115f20d3bb96d9f64a43cba7c4af3de12f78eaf0b7b6f6565eecd243cb510fb274533e1ec1c998",
+      "passwordSalt": "1ab34b12ea7e4c68189d814d4edfccc6"
+    },
+    {
+      "id": "usr-community-1",
+      "email": "david.okafor@rtc-demo.org",
+      "fullName": "David Okafor",
+      "role": "community",
+      "status": "active",
+      "emailVerified": true,
+      "consentGiven": true,
+      "privacySettings": {
+        "shareProfileWithEmployers": false,
+        "shareContactWithMentors": true,
+        "hideSensitiveDisplacementInfo": true
+      },
+      "blockedUserIds": [],
+      "createdAt": "2026-11-27T12:39:33.703Z",
+      "passwordHash": "f36ca38d9ce2279911af8ce5a250cbc1fdd343a97ab7aae31dd804884438c137b71c1c55d3398deeb6db858ea36f85b8d2a6a21850fc6d9908579953909e6e14",
+      "passwordSalt": "625ac78fcc310f1210b1064a0198cbc1"
+    },
+    {
+      "id": "usr-community-2",
+      "email": "elena.morales@rtc-demo.org",
+      "fullName": "Dr. Elena Morales",
+      "role": "community",
+      "status": "active",
+      "emailVerified": true,
+      "consentGiven": true,
+      "privacySettings": {
+        "shareProfileWithEmployers": false,
+        "shareContactWithMentors": true,
+        "hideSensitiveDisplacementInfo": true
+      },
+      "blockedUserIds": [],
+      "createdAt": "2026-11-27T12:39:33.703Z",
+      "passwordHash": "f36ca38d9ce2279911af8ce5a250cbc1fdd343a97ab7aae31dd804884438c137b71c1c55d3398deeb6db858ea36f85b8d2a6a21850fc6d9908579953909e6e14",
+      "passwordSalt": "625ac78fcc310f1210b1064a0198cbc1"
+    },
+    {
+      "id": "usr-employer-1",
+      "email": "hiring@nordictech.example",
+      "fullName": "Sofia Lindqvist",
+      "role": "employer",
+      "status": "active",
+      "emailVerified": true,
+      "consentGiven": true,
+      "privacySettings": {
+        "shareProfileWithEmployers": false,
+        "shareContactWithMentors": false,
+        "hideSensitiveDisplacementInfo": true
+      },
+      "blockedUserIds": [],
+      "createdAt": "2026-11-27T12:39:33.703Z",
+      "passwordHash": "5da936d47bf6cfd4e2678623ed788681fc131400403ea1f46ebb334c558bc648e943ec6d78db2baa8beefcc579c53ddfb646cc2d449dc32ffe2ba449901890b7",
+      "passwordSalt": "fd94e474f53fb52a25d49825f746c5db"
+    },
+    {
+      "id": "usr-employer-2",
+      "email": "talent@civitasbuild.example",
+      "fullName": "Marcus Weber",
+      "role": "employer",
+      "status": "active",
+      "emailVerified": true,
+      "consentGiven": true,
+      "privacySettings": {
+        "shareProfileWithEmployers": false,
+        "shareContactWithMentors": false,
+        "hideSensitiveDisplacementInfo": true
+      },
+      "blockedUserIds": [],
+      "createdAt": "2026-11-27T12:39:33.703Z",
+      "passwordHash": "5f66cd7eb4a7af329116fd30c3b0c026a8980893fe8c2289d8a5de9f4267e88ea92a86d4084cd0b8a87acc87eab2d21783cacab2012bf7f236463038b548343e",
+      "passwordSalt": "ea255a2f69cdb49c50441d60107a1de9"
+    }
+  ],
+  "refugeeProfiles": [
+    {
+      "userId": "usr-refugee-1",
+      "headline": "Full-Stack Software Engineer & Cloud Systems Specialist",
+      "summary": "5+ years designing resilient web applications, REST APIs, and accessible healthcare portals. Experienced in cross-cultural engineering teams and agile delivery.",
+      "location": "Berlin, Germany",
+      "remotePreference": "hybrid",
+      "employmentPreference": "full-time",
+      "industry": "Software & Technology",
+      "skills": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "REST APIs",
+        "Docker"
+      ],
+      "languages": [
+        "Arabic (Native)",
+        "English (C1)",
+        "German (B1)"
+      ],
+      "qualifications": [
+        "B.Sc. Computer Engineering",
+        "AWS Cloud Practitioner"
+      ],
+      "education": [
+        {
+          "id": "edu-1",
+          "institution": "Damascus University",
+          "degree": "Bachelor of Science",
+          "fieldOfStudy": "Computer Engineering",
+          "startYear": "2015",
+          "endYear": "2019",
+          "documentsAvailable": false,
+          "notes": "Original transcript currently unavailable; available for alternative competency assessment."
+        }
+      ],
+      "experience": [
+        {
+          "id": "exp-1",
+          "company": "MedBridge Digital",
+          "title": "Software Engineer",
+          "location": "Remote",
+          "startDate": "2021-03",
+          "endDate": "2024-08",
+          "current": false,
+          "description": "Built patient intake portals and TypeScript microservices serving 45,000+ monthly active users."
+        }
+      ],
+      "incompleteDocsAllowed": true,
+      "certificateFileIds": [],
+      "updatedAt": "2026-11-27T12:39:33.703Z"
+    }
+  ],
+  "communityProfiles": [
+    {
+      "userId": "usr-community-1",
+      "organizationName": "Horizon Talent Foundation",
+      "organizationType": "Career & Skills NGO",
+      "isMentor": true,
+      "mentorVerified": true,
+      "verificationRequested": false,
+      "expertise": [
+        "Software Engineering",
+        "Technical Interviews",
+        "CV Preparation",
+        "European Tech Hiring"
+      ],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "availability": "Tue & Thu · 16:00–19:00 CET",
+      "bio": "Senior Engineering Manager mentoring displaced software engineers on portfolio positioning and system design interviews.",
+      "location": "Amsterdam, Netherlands",
+      "updatedAt": "2026-11-27T12:39:33.703Z"
+    },
+    {
+      "userId": "usr-community-2",
+      "organizationName": "Global Credential Bridge",
+      "organizationType": "Educational & Credential Advisory",
+      "isMentor": true,
+      "mentorVerified": true,
+      "verificationRequested": false,
+      "expertise": [
+        "Credential Recognition",
+        "Healthcare Licensing",
+        "Engineering Equivalency",
+        "University Admissions"
+      ],
+      "languages": [
+        "English",
+        "Spanish",
+        "German"
+      ],
+      "availability": "Mon & Wed · 14:00–17:00 CET",
+      "bio": "Specialist in ENIC-NARIC equivalency workflows and UNESCO Qualifications Passport documentation.",
+      "location": "Zurich, Switzerland",
+      "updatedAt": "2026-11-27T12:39:33.703Z"
+    }
+  ],
+  "employerProfiles": [
+    {
+      "userId": "usr-employer-1",
+      "companyName": "NordicTech Solutions",
+      "industry": "Software & Technology",
+      "website": "https://nordictech.example",
+      "location": "Stockholm / Remote Europe",
+      "companySize": "200–500 employees",
+      "description": "Inclusive enterprise software company committed to skills-first hiring and structured onboarding for international talent.",
+      "verified": true,
+      "verificationRequested": false,
+      "verificationNotes": "Verified corporate registration and inclusive hiring charter.",
+      "updatedAt": "2026-11-27T12:39:33.703Z"
+    },
+    {
+      "userId": "usr-employer-2",
+      "companyName": "Civitas Infrastructure Group",
+      "industry": "Engineering & Construction",
+      "website": "https://civitasbuild.example",
+      "location": "Munich, Germany",
+      "companySize": "50–200 employees",
+      "description": "Sustainable urban civil engineering consultancy.",
+      "verified": false,
+      "verificationRequested": true,
+      "verificationNotes": "Awaiting administrator verification before public job publishing.",
+      "updatedAt": "2026-11-27T12:39:33.703Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-1",
+      "employerId": "usr-employer-1",
+      "companyName": "NordicTech Solutions",
+      "employerVerified": true,
+      "title": "Full-Stack TypeScript Engineer",
+      "location": "Remote (EU Timezones)",
+      "remoteType": "remote",
+      "employmentType": "full-time",
+      "industry": "Software & Technology",
+      "salaryRange": "€58,000 – €72,000 / year",
+      "description": "Join our core product platform team building accessible civic and enterprise portals. We evaluate candidates on practical engineering skills and welcome diverse pathways.",
+      "requirements": [
+        "3+ years experience with TypeScript and React or Node.js",
+        "Experience designing REST APIs and relational data models",
+        "Strong collaborative communication in English"
+      ],
+      "requiredSkills": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "REST APIs"
+      ],
+      "languages": [
+        "English"
+      ],
+      "status": "open",
+      "createdAt": "2026-11-27T12:39:33.703Z",
+      "updatedAt": "2026-11-27T12:39:33.703Z"
+    },
+    {
+      "id": "job-2",
+      "employerId": "usr-employer-1",
+      "companyName": "NordicTech Solutions",
+      "employerVerified": true,
+      "title": "Cloud Infrastructure & DevOps Specialist",
+      "location": "Stockholm / Hybrid",
+      "remoteType": "hybrid",
+      "employmentType": "full-time",
+      "industry": "Software & Technology",
+      "salaryRange": "€62,000 – €78,000 / year",
+      "description": "Automate CI/CD pipelines, manage containerized workloads, and strengthen security posture across our cloud platforms.",
+      "requirements": [
+        "Hands-on experience with Docker, Kubernetes, or Terraform",
+        "Linux administration and observability tooling"
+      ],
+      "requiredSkills": [
+        "Docker",
+        "Linux",
+        "CI/CD",
+        "Cloud Security",
+        "AWS"
+      ],
+      "languages": [
+        "English"
+      ],
+      "status": "open",
+      "createdAt": "2026-11-27T12:39:33.703Z",
+      "updatedAt": "2026-11-27T12:39:33.703Z"
+    },
+    {
+      "id": "job-3",
+      "employerId": "usr-employer-1",
+      "companyName": "NordicTech Solutions",
+      "employerVerified": true,
+      "title": "Multilingual Customer Operations Analyst",
+      "location": "Berlin, Germany",
+      "remoteType": "hybrid",
+      "employmentType": "full-time",
+      "industry": "Operations & Support",
+      "salaryRange": "€42,000 – €50,000 / year",
+      "description": "Support enterprise clients across EMEA with onboarding, workflow troubleshooting, and documentation in Arabic, English, or German.",
+      "requirements": [
+        "Fluent Arabic and professional English",
+        "Analytical problem-solving and customer empathy"
+      ],
+      "requiredSkills": [
+        "Customer Operations",
+        "Technical Writing",
+        "SQL Basics",
+        "CRM"
+      ],
+      "languages": [
+        "Arabic",
+        "English",
+        "German"
+      ],
+      "status": "open",
+      "createdAt": "2026-11-27T12:39:33.703Z",
+      "updatedAt": "2026-11-27T12:39:33.703Z"
+    },
+    {
+      "id": "job-4",
+      "employerId": "usr-employer-1",
+      "companyName": "NordicTech Solutions",
+      "employerVerified": true,
+      "title": "Frontend Accessibility Engineer (Contract)",
+      "location": "Remote",
+      "remoteType": "remote",
+      "employmentType": "contract",
+      "industry": "Software & Technology",
+      "salaryRange": "€55 / hour",
+      "description": "Audit and elevate WCAG AA compliance across mobile-first web applications.",
+      "requirements": [
+        "React, Semantic HTML, ARIA, Tailwind CSS"
+      ],
+      "requiredSkills": [
+        "React",
+        "TypeScript",
+        "WCAG Accessibility",
+        "CSS"
+      ],
+      "languages": [
+        "English"
+      ],
+      "status": "open",
+      "createdAt": "2026-11-27T12:39:33.703Z",
+      "updatedAt": "2026-11-27T12:39:33.703Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-1",
+      "jobId": "job-1",
+      "candidateId": "usr-refugee-1",
+      "candidateName": "Amina Hassan",
+      "candidateEmail": "amina.hassan@rtc-demo.org",
+      "coverLetter": "I have 5 years of experience building TypeScript and React applications including patient intake platforms. I would love to bring my full-stack background to NordicTech.",
+      "status": "Shortlisted",
+      "createdAt": "2026-11-27T12:39:33.703Z",
+      "updatedAt": "2026-11-27T12:39:33.703Z"
+    }
+  ],
+  "savedJobs": [
+    {
+      "userId": "usr-refugee-1",
+      "jobId": "job-2",
+      "createdAt": "2026-11-27T12:39:33.703Z"
+    }
+  ],
+  "credentials": [
+    {
+      "id": "cred-1",
+      "userId": "usr-refugee-1",
+      "userName": "Amina Hassan",
+      "title": "B.Sc. in Computer Engineering",
+      "issuingInstitution": "Damascus University",
+      "country": "Syria",
+      "fieldOfStudy": "Computer Engineering",
+      "hasOriginalDocument": false,
+      "notes": "Original sealed diploma left behind during relocation; seeking alternative recognition pathway.",
+      "aiGuidanceNote": "Informational AI Guidance (Not an official credential verification decision): Consider applying for the UNESCO Qualifications Passport (UQP) and contacting German ZAB (Central Office for Foreign Education) for a Statement of Comparability via structured interview assessment.",
+      "officialStatus": "Pending Review",
+      "createdAt": "2026-11-27T12:39:33.703Z",
+      "updatedAt": "2026-11-27T12:39:33.703Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-1",
+      "title": "European Workplace Readiness & CV Standards",
+      "provider": "Horizon Talent Foundation",
+      "category": "Career Readiness",
+      "level": "Beginner",
+      "duration": "3 hours",
+      "description": "Translate international qualifications into clear competency-focused CVs and prepare for structured behavioral interviews.",
+      "modules": [
+        {
+          "id": "m1",
+          "title": "Competency-Based CV Formatting",
+          "durationMinutes": 45,
+          "summary": "Highlight measurable impact even with career gaps."
+        },
+        {
+          "id": "m2",
+          "title": "Explaining Non-Linear Career Paths",
+          "durationMinutes": 45,
+          "summary": "Confident framing of relocation and upskilling."
+        },
+        {
+          "id": "m3",
+          "title": "Mock Interview Frameworks (STAR)",
+          "durationMinutes": 90,
+          "summary": "Practice answering technical and behavioral prompts."
+        }
+      ],
+      "enrolledUserIds": [
+        "usr-refugee-1"
+      ],
+      "completedModulesByUser": {
+        "usr-refugee-1": [
+          "m1"
+        ]
+      }
+    },
+    {
+      "id": "course-2",
+      "title": "Credential Equivalency & Licensing Navigator",
+      "provider": "Global Credential Bridge",
+      "category": "Credential Recognition",
+      "level": "Beginner",
+      "duration": "2.5 hours",
+      "description": "Step-by-step roadmap for ENIC-NARIC assessments, UNESCO Qualifications Passport, and regulated profession bridging.",
+      "modules": [
+        {
+          "id": "c2-m1",
+          "title": "Document Alternatives & Sworn Statements",
+          "durationMinutes": 50,
+          "summary": "How recognition bodies evaluate incomplete documentation."
+        },
+        {
+          "id": "c2-m2",
+          "title": "Bridging Exams & Portfolio Assessments",
+          "durationMinutes": 50,
+          "summary": "Demonstrating practical skills when transcripts are absent."
+        },
+        {
+          "id": "c2-m3",
+          "title": "Funding & Fee Waiver Grants",
+          "durationMinutes": 50,
+          "summary": "Applying for municipal translation and assessment grants."
+        }
+      ],
+      "enrolledUserIds": [],
+      "completedModulesByUser": {}
+    },
+    {
+      "id": "course-3",
+      "title": "Cloud Architecture & Modern TypeScript",
+      "provider": "NordicTech Open Academy",
+      "category": "Technical Skills",
+      "level": "Intermediate",
+      "duration": "6 hours",
+      "description": "Hands-on engineering labs covering TypeScript API design, automated testing, and containerized deployments.",
+      "modules": [
+        {
+          "id": "c3-m1",
+          "title": "Type-Safe API Contracts",
+          "durationMinutes": 120,
+          "summary": "Schema validation and error resilience."
+        },
+        {
+          "id": "c3-m2",
+          "title": "Containerizing Services with Docker",
+          "durationMinutes": 120,
+          "summary": "Production multi-stage builds."
+        },
+        {
+          "id": "c3-m3",
+          "title": "Technical System Design Case Study",
+          "durationMinutes": 120,
+          "summary": "End-to-end architecture walkthrough."
+        }
+      ],
+      "enrolledUserIds": [],
+      "completedModulesByUser": {}
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-1",
+      "organizerId": "usr-community-1",
+      "organizerName": "Horizon Talent Foundation",
+      "title": "Tech CV & Portfolio Clinic (Live Workshop)",
+      "type": "Workshop",
+      "date": "2026-12-05T16:00:00Z",
+      "location": "Online · Video Session",
+      "meetingLink": "https://meet.example.org/rtc-cv-clinic",
+      "description": "Interactive small-group feedback session with engineering hiring managers reviewing candidate portfolios.",
+      "attendeeIds": [
+        "usr-refugee-1"
+      ],
+      "createdAt": "2026-11-27T12:39:33.703Z"
+    },
+    {
+      "id": "evt-2",
+      "organizerId": "usr-community-2",
+      "organizerName": "Global Credential Bridge",
+      "title": "Credential Recognition Q&A for Engineers & Healthcare Staff",
+      "type": "Training",
+      "date": "2026-12-10T14:00:00Z",
+      "location": "Online · Video Session",
+      "meetingLink": "https://meet.example.org/rtc-credentials",
+      "description": "Guidance on alternative assessment pathways when academic diplomas cannot be retrieved.",
+      "attendeeIds": [],
+      "createdAt": "2026-11-27T12:39:33.703Z"
+    }
+  ],
+  "mentorships": [
+    {
+      "id": "ment-1",
+      "mentorId": "usr-community-1",
+      "mentorName": "David Okafor",
+      "menteeId": "usr-refugee-1",
+      "menteeName": "Amina Hassan",
+      "topic": "System Design Interview Practice",
+      "message": "Looking for guidance on European senior engineer technical interview expectations.",
+      "status": "Accepted",
+      "scheduledAt": "2026-12-03T16:30:00Z",
+      "meetingLink": "https://meet.example.org/david-amina-session",
+      "createdAt": "2026-11-27T12:39:33.703Z",
+      "updatedAt": "2026-11-27T12:39:33.703Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1",
+      "conversationId": "usr-community-1__usr-refugee-1",
+      "senderId": "usr-community-1",
+      "senderName": "David Okafor",
+      "recipientId": "usr-refugee-1",
+      "recipientName": "Amina Hassan",
+      "body": "Hi Amina, I reviewed your profile and confirmed our mentorship session for Thursday. Bring any architecture notes you would like to walk through.",
+      "createdAt": "2026-11-27T12:39:33.703Z"
+    },
+    {
+      "id": "msg-17172a16",
+      "conversationId": "usr-community-1__usr-refugee-1",
+      "senderId": "usr-refugee-1",
+      "senderName": "Amina Hassan",
+      "recipientId": "usr-community-1",
+      "recipientName": "David Okafor",
+      "body": "Smoke test message",
+      "createdAt": "2026-11-27T12:39:34.038Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1b287dc4-989c-4894-8023-3f57ece56b18",
+      "userId": "usr-community-1",
+      "title": "New message from Amina Hassan",
+      "body": "Smoke test message",
+      "category": "message",
+      "targetView": "messages",
+      "read": false,
+      "createdAt": "2026-11-27T12:39:34.038Z"
+    },
+    {
+      "id": "notif-1",
+      "userId": "usr-refugee-1",
+      "title": "Application Shortlisted",
+      "body": "NordicTech Solutions shortlisted your application for Full-Stack TypeScript Engineer.",
+      "category": "job",
+      "targetView": "jobs",
+      "read": false,
+      "createdAt": "2026-11-27T12:39:33.703Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "usr-refugee-1",
+      "title": "Mentorship Session Confirmed",
+      "body": "David Okafor accepted your mentorship request for System Design Interview Practice.",
+      "category": "mentorship",
+      "targetView": "learning",
+      "read": false,
+      "createdAt": "2026-11-27T12:39:33.703Z"
+    }
+  ],
+  "complaints": [],
+  "securityLogs": [
+    {
+      "id": "log-4be01da1-be2f-4267-9b02-52b34e9152f3",
+      "actorId": "usr-employer-1",
+      "actorEmail": "hiring@nordictech.example",
+      "action": "USER_LOGIN",
+      "target": "employer",
+      "timestamp": "2026-11-27T12:39:34.096Z"
+    },
+    {
+      "id": "log-f5dbacec-4da4-4e9e-84ec-f8c5317e408c",
+      "actorId": "usr-refugee-1",
+      "actorEmail": "amina.hassan@rtc-demo.org",
+      "action": "USER_LOGIN",
+      "target": "refugee",
+      "timestamp": "2026-11-27T12:39:34.003Z"
+    },
+    {
+      "id": "log-1",
+      "actorId": "system",
+      "actorEmail": "system@rtc.local",
+      "action": "PLATFORM_INITIALIZED",
+      "target": "Refugee Talent Connect Core Store",
+      "timestamp": "2026-11-27T12:39:33.703Z"
+    }
+  ],
+  "files": [],
+  "settings": {
+    "requireEmployerVerificationForPublicJobs": true,
+    "allowSelfRegistration": true,
+    "maintenanceNotice": "",
+    "credentialGuidanceIntro": "AI Credential Guidance provides informational pathways only. Official qualification recognition is issued solely by accredited national evaluators or verified platform reviewers."
+  }
+}

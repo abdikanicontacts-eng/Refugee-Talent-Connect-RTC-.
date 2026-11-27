@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --rtc-navy: #071B49;
+    --rtc-blue: #123C94;
+    --rtc-electric: #168BFF;
+    --rtc-cyan: #8DEBFF;
+    --rtc-gold: #E8C66A;
+    --rtc-surface: #FFFFFF;
+    --rtc-bg: #F5F7FA;
+    --rtc-ink: #17233B;
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #F5F7FA;
+    color: #17233B;
+  }
+
+  .dark body {
+    background-color: #040E24;
+    color: #F1F5F9;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
